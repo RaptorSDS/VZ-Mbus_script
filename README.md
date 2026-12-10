@@ -3,7 +3,7 @@
 Ein schlankes Bash-Skript, das einen **M-Bus-Zähler** (Strom, Gas, Wärme, Wasser …) ausliest und den Zählerstand an die **[Volkszähler](https://volkszaehler.org)-Middleware** sendet. Ohne Perl, nur mit `libmbus`, `xmllint` und `wget`.
 
 ![Shell](https://img.shields.io/badge/shell-bash-4EAA25?logo=gnubash&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-blue)
+![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange.svg)
 
 ---
 
@@ -181,4 +181,12 @@ Beispiel: Abfrage alle 3 Minuten (Pfad anpassen):
 
 ## Lizenz
 
-Veröffentlicht unter der [MIT-Lizenz](LICENSE) – © 2023 RaptorSDS
+Copyright © 2023-2026 Tobias ([@RaptorSDS](https://github.com/RaptorSDS)).
+
+Dieses Projekt steht unter der **[PolyForm Noncommercial License 1.0.0](LICENSE)**:
+
+- ✅ privat nutzen, ändern, weitergeben, für Hobby, Bildung, Forschung und gemeinnützige Zwecke
+- ✅ Bedingung: der Hinweis auf den Ersteller (`Required Notice` in [LICENSE](LICENSE)) muss bei jeder Weitergabe erhalten bleiben
+- ❌ keine kommerzielle Nutzung (z. B. Verkauf, Beilage zu verkaufter Hardware, Einbau in kommerzielle Produkte)
+
+Für eine kommerzielle Nutzung bitte vorher den Ersteller fragen.
